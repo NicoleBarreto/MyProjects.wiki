@@ -9,5 +9,6 @@ O objetivo foi criar um balneário em um terreno localizado no centro de São Pa
 ***
 
 # O Lado B do Cartão Postal de SP
+Trabalho realizado na disciplina de Desenho e Representação da Cidade II. O objetivo foi mostrar no cartão postal da cidade a realidade do local 
 ## Copan
-![](https://github.com/NicoleBarreto/MyProjects/blob/master/prancha%20copan.pdf)
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/Cartao%20postal%20copan%20sp.jpg)
