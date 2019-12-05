@@ -1,7 +1,10 @@
-![](https://github.com/NicoleBarreto/MyProjects/blob/master/balneario%20F2.jpg)***
-#Habitação Cambuci 
-Trabalho realizado na disciplina metodologia de projeto IV. A proposta 
+# Habitação Cambuci 
+Trabalho em dupla com Isabela Laet, realizado na disciplina metodologia de projeto IV. A proposta foi criar um edificio com três tipologias de apartamento, com um térreo publico. 
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/Maquete.jfif)
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/Maquete%202.jfif)
+
+## Prancha Final Trabalho Habitação Cambuci 
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/Prancha%20final%20-%20Nicole%20e%20Isabela.pdf)
 
 ***
 # Balneario
