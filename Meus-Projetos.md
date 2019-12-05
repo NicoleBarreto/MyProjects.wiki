@@ -1,4 +1,4 @@
-***
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/balneario%20F2.jpg)***
 #Habitação Cambuci 
 Trabalho realizado na disciplina metodologia de projeto IV. A proposta 
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/Maquete.jfif)
@@ -11,7 +11,7 @@ O objetivo foi criar um balneário em um terreno localizado no centro de São Pa
 ## Implantação
 ![Balneario](https://github.com/NicoleBarreto/MyProjects/blob/master/Balneario/Balneario%20-%20remaximizado.png)
 ## Cortes e Perspectivas
-![Cortes do balneario](https://github.com/NicoleBarreto/MyProjects/blob/master/Balneario/Balneario%20-%20remaximizado.png)
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/balneario%20F2.jpg)
 ***
 
 # O Lado B do Cartão Postal de SP
