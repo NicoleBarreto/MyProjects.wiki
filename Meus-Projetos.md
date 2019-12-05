@@ -1,5 +1,5 @@
 # Habitação Cambuci 
-Trabalho em dupla com Isabela Laet, realizado na disciplina metodologia de projeto IV. A proposta foi criar um edificio com três tipologias de apartamento, com um térreo publico. 
+Trabalho em dupla com Isabela Laet, realizado na disciplina metodologia de projeto IV. A proposta foi criar um edifício com três tipologias de apartamento e um térreo com uso público. 
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/Maquete.jfif)
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/Maquete%202.jfif)
 
