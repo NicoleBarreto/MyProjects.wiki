@@ -9,7 +9,11 @@ https://github.com/NicoleBarreto/MyProjects/blob/master/Prancha%20final%20-%20Ni
 
 # Mirada
 
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.01.jpeg)
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.02.jpeg)
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.02%20(1).jpeg)
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.03.jpeg)
+
 
 ***
 # Balneario
