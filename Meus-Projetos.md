@@ -5,6 +5,7 @@ Trabalho em dupla com Isabela Laet, realizado na disciplina metodologia de proje
 
 ## Prancha Final Trabalho Habitação Cambuci 
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/Prancha%20final%20-%20Nicole%20e%20Isabela.png)
+https://github.com/NicoleBarreto/MyProjects/blob/master/Prancha%20final%20-%20Nicole%20e%20Isabela.png
 
 ***
 # Balneario
