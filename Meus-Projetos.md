@@ -7,9 +7,9 @@ Trabalho em dupla com Isabela Laet, realizado na disciplina metodologia de proje
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/Prancha%20final%20-%20Nicole%20e%20Isabela.png)
 https://github.com/NicoleBarreto/MyProjects/blob/master/Prancha%20final%20-%20Nicole%20e%20Isabela.png
 
-#Mirada
+# Mirada
 
-https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.03.jpeg
+![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.03.jpeg)
 
 ***
 # Balneario
