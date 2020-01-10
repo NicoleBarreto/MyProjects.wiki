@@ -8,7 +8,7 @@ Trabalho em dupla com Isabela Laet, realizado na disciplina metodologia de proje
 https://github.com/NicoleBarreto/MyProjects/blob/master/Prancha%20final%20-%20Nicole%20e%20Isabela.png
 
 # Mirada
-
+Trabalho realizado pela disciplina Estúdio vertical. Trabalho realizado em grupo, composto de diferentes anos que cursam arquitetura e urbanismo. A proposta deste trabalho foi olhar a Cidade de São Paulo de outro ponto de vista, para se ter noção do todo. O produto final foi um panfleto no tamanho de uma folha A1.
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.01.jpeg)
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.02.jpeg)
 ![](https://github.com/NicoleBarreto/MyProjects/blob/master/WhatsApp%20Image%202019-12-09%20at%2015.43.02%20(1).jpeg)
